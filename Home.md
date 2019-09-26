@@ -11,7 +11,7 @@ Table of contents
 ## Requirements
 
 ### Hardware
-In addition to the (VKmaker Smart Car)[https://www.amazon.com/gp/product/B01CXVA6IO/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1] kit you will also need an LM393 speed sensor.
+In addition to the [VKmaker Smart Car](https://www.amazon.com/gp/product/B01CXVA6IO/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) kit you will also need an LM393 speed sensor.
 
 ## Software
 The [Arduino IDE](https://www.arduino.cc/en/Main/Software).

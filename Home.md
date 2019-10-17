@@ -36,6 +36,15 @@ Let's address the wiring schematics provided with the kit and get PWM working co
 ### Speed Sensors
 Next, let's address the issue of matching speeds for the two motors.  Remove the motor controller from the chassis.  It is too close to the cutout for the speed sensor on the right side and the front left brass standoff on the motor controller will interfere with the speed sensor.  Once the standoff is removed from the motor controller you can reinstall the motor controller using the two remaining standoffs and the third that is acting as a support.
 
+The speed sensors can be secured in place with hot glue.  If you chose to screw them in place you will have to drill your own holes in the chassis.  Wire the sensors to pins 2 and 3 as we will need the external interrupts available on those two pins.
+
+| Sensor Shield | Left Speed Sensor | Right Speed Sensor |
+|---------------|-------------------|--------------------|
+| V | 5V | 5V |
+| G | GND | GND |
+| 2 | OUT | |
+| 3 | | OUT |
+
 ## Functions
 
 ## Examples

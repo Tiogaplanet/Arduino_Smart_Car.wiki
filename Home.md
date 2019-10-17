@@ -100,5 +100,5 @@ Now that all of the hardware is in place, it's time to look at the API.
 <sup>1</sup> Denotes a method that requires speed sensors.
 
 ## Examples
-smart_car_test: Let the robot car roam about the room.
-smart_car_interrupts: Another roaming example, this time using the speed sensors to drive by distance.
+* smart_car_test: Let the robot car roam about the room.
+* smart_car_interrupts: Another roaming example, this time using the speed sensors to drive by distance.

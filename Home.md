@@ -17,9 +17,12 @@ In addition to the [VKmaker Smart Car](https://www.amazon.com/gp/product/B01CXVA
 The [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 
 ## Hardware Changes
-If you follow the instructions provided with the kit will get you a robot that spins both motors at full speed.  For robots operating on tile or hardwood this will result in the robot failing to gain traction on one or both wheels.  If your floors are smooth enough the caster will be a problem too as it won't experience enough rolling friction to track behind the robot.  If the caster doesn't track well behind the robot no amount of tinkering with the drive wheels will keep the robot from veering left or right.  However, we can tackle the problem of the motors spinning at slightly different speeds using Pulse Width Modulation (PWM).  
+If you follow the instructions provided with the kit will get you a robot that spins both motors at full speed.  For robots operating on tile or hardwood this will result in the robot failing to gain traction on one or both wheels.  If your floors are smooth enough the caster will be a problem too as it won't experience enough rolling friction to track correctly behind the robot.  If the caster doesn't track well behind the robot no amount of tinkering with the drive wheels will keep the robot from veering left or right.  However, we can tackle the problem of the motors spinning at full speed using PWM and we can tackle the motors operating at slightly different speeds using the speed sensors.  
 
-Before we enable PWM, let us first address the wiring schematics provided with the kit.  The instructions recommend connecting the motor controller using the analog connection block of the Sensor Shield v5.0 and they don't provide and instruction on how to connect the PWM-enable lines.  I disagree with this recommendation as I may want to use the analog pins for actual analog sensors down the road.  There are plenty of available digital pins available on the Sensor Shield.  Remove the jumpers on ENA and ENB of the motor controller.  Now, let's wire things up like this:
+### Pulse Width Modulation
+The sketch included with the robot is documented and with some trial and error you can modify it to use PWM allowing better control of the speed of the motors.  Strangely, the schematics provided in the kit don't show you how to send PWM to the motor controller. If you are familiar with Arduino it shouldn't be too difficult to re-wire the connections between the Arduino and the motor controller to enable PWM.
+
+Let's address the wiring schematics provided with the kit and get PWM working correctly.  The instructions recommend connecting the motor controller using the analog connection block of the Sensor Shield v5.0 and they don't provide any instruction on how to connect the PWM-enable lines.  Besides neglecting PWM, the instructions lead us to use the analog pins which are better kept available for actual analog sensors later.  There are plenty of available digital pins available on the Sensor Shield.  Remove the jumpers on ENA and ENB of the motor controller to enable PWM.  Now, let's wire things up like this:
 
 |Sensor Shield | Motor controller |
 |--------|------------------|
@@ -30,9 +33,8 @@ Before we enable PWM, let us first address the wiring schematics provided with t
 | 9 | IN4    |
 | 11 | ENB    |
 
-The sketch included with the robot is documented and with some trial and error you can modify it to use PWM allowing better control of the speed of the motors.  Strangely, the schematics provided in the kit don't support sending PWM to the LN298. If you are familiar with Arduino it shouldn't be too difficult to re-wire the connections between the Arduino and the LN298 to enable PWM however you would still be left with a robot that spins each motor at slightly different speeds.  The following is a description of the modifications necessary to use PWM and match the speeds of the two motors for straight line tracking.
-
-First, remove the motor controller from the chassis.  It is too close to the cutout for the speed sensor on the right side and the front left brass standoff on the motor controller will interfere with the speed sensor.  Once the standoff is removed from the motor controller you can reinstall the motor controller using the two remaining standoffs and the third that is acting as a support.
+### Speed Sensors
+Next, let's address the issue of matching speeds for the two motors.  Remove the motor controller from the chassis.  It is too close to the cutout for the speed sensor on the right side and the front left brass standoff on the motor controller will interfere with the speed sensor.  Once the standoff is removed from the motor controller you can reinstall the motor controller using the two remaining standoffs and the third that is acting as a support.
 
 ## Functions
 

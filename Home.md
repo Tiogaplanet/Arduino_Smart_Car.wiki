@@ -92,12 +92,12 @@ Now that all of the hardware is in place, it's time to look at the API.
 | | driveBackwardTime() |
 | | turnLeftTime() |
 | | turnRightTime() |
-| | driveForwardDistance()* |
-| | driveBackwardDistance()* |
-| | turnLeftDegrees()* |
-| | turnRightDegrees()* |
+| | driveForwardDistance()<sup>1</sup> |
+| | driveBackwardDistance()<sup>1</sup> |
+| | turnLeftDegrees()<sup>1</sup> |
+| | turnRightDegrees()<sup>1</sup> |
 | | stop() |
-* Denotes a method that requires speed sensors.
+<sup>1</sup> Denotes a method that requires speed sensors.
 
 ## Examples
 smart_car_test: Let the robot car roam about the room.

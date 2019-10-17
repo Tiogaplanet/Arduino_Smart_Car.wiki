@@ -24,7 +24,7 @@ The sketch included with the robot is documented and with some trial and error y
 
 Let's address the wiring schematics provided with the kit and get PWM working correctly.  The instructions recommend connecting the motor controller using the analog connection block of the Sensor Shield v5.0 and they don't provide any instruction on how to connect the PWM-enable lines.  Besides neglecting PWM, the instructions lead us to use the analog pins which are better kept available for actual analog sensors later.  There are plenty of available digital pins available on the Sensor Shield.  Remove the jumpers on ENA and ENB of the motor controller to enable PWM.  Now, let's wire things up like this:
 
-|Sensor Shield | Motor controller |
+| Sensor Shield | Motor controller |
 |--------|------------------|
 | 5 | ENA    |
 | 6 | IN1    |
@@ -32,6 +32,25 @@ Let's address the wiring schematics provided with the kit and get PWM working co
 | 8 | IN3    |
 | 9 | IN4    |
 | 11 | ENB    |
+
+### Servo
+The instructions use pin 11 for the servo but we've used pin 11 for the motor controller.  Let's wire up the servo like this:
+
+| Sensor Shield | Servo |
+|---------------|-------|
+| V | Red |
+| G | Brown |
+| 12 | Orange |
+
+##Ultrasonic Sensor
+The instructions use pins 8 and 9 for the ultrasonic module but we've used them for the motor controller too.  Let's wire the ultrasonic sensor like this:
+
+| Sensor Shield | Ultrasonic sensor |
+|---------------|-------------------|
+| V | VCC |
+| G | GND |
+| 10 | Echo |
+| 4 | Trigger |
 
 ### Speed Sensors
 Next, let's address the issue of matching speeds for the two motors.  Remove the motor controller from the chassis.  It is too close to the cutout for the speed sensor on the right side and the front left brass standoff on the motor controller will interfere with the speed sensor.  Once the standoff is removed from the motor controller you can reinstall the motor controller using the two remaining standoffs and the third that is acting as a support.

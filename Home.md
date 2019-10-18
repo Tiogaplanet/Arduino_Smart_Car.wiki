@@ -70,9 +70,15 @@ The speed sensors can be secured in place with hot glue.  If you chose to screw 
 | 3 | | OUT |
 
 ### Errata
+
+#### Servo
 The kit I received contained a servo base with servo arm already installed.  The arm was installed incorrectly, with the screws installed through the servo arm first, then through the servo base.  Those screws can't be simply turned around as they are too long and will interfere with the body of the servo as it turns.  My kit included a small bag containing many small screws and nuts.  I was able to find a pair of screws and nuts to replace the incorrectly installed screws.  Furthermore, there is a file on  the DVD called "Instructions.doc" which direct you to install an  M3 * 8 screw (included) through the center of the servo arm and into the servo shaft.  Do this after you have replaced the two incorrect screws.
 
-Another noticable error in the instructions is that it instructs you to install the batter box with a single screw.  Over time the battery box will pivot away from the chassis as the robot executes sharp turns.  This is easily fixed with some drilling and adding a second screw.  I chose to fix the problem by using Velcro to affix the battery box to the chassis.
+#### Battery box
+Another noticeable error in the instructions is that it instructs you to install the battery box with a single screw.  Over time the battery box will pivot away from the chassis as the robot executes sharp turns.  This is easily fixed with some drilling and adding a second screw.  I chose to fix the problem by using Velcro to affix the battery box to the chassis.
+
+#### Barrel connector and power switch
+Following the instructions for connecting the power switch will leave you with wiring that will always power the Arduino regardless of the position of the switch.  Install the ends of the barrel connector wires into the motor controller.  Cut the red power line between the battery box and the barrel connector and install the switch there.
 
 ## Functions
 Now that all of the hardware is in place, it's time to look at the API.

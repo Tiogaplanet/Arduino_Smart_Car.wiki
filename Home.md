@@ -47,6 +47,8 @@ The instructions use pin 11 for the servo but we've used pin 11 for the motor co
 | G | Brown |
 | 12 | Orange |
 
+<img src="https://github.com/Tiogaplanet/Arduino_Smart_Car/raw/master/images/servo.jpg" alt="A view of the servo wiring from behind." width="800">
+
 #### Ultrasonic Sensor
 The instructions use pins 8 and 9 for the ultrasonic module but we've used them for the motor controller too.  Let's wire the ultrasonic sensor like this:
 
@@ -56,6 +58,8 @@ The instructions use pins 8 and 9 for the ultrasonic module but we've used them 
 | G | GND |
 | 10 | Echo |
 | 4 | Trigger |
+
+<img src="https://github.com/Tiogaplanet/Arduino_Smart_Car/raw/master/images/ultrasonic_wiring.jpg" alt="The wiring for the ultrasonic sensor." width="800">
 
 #### Speed Sensors
 Next, let's address the issue of matching speeds for the two motors.  Remove the motor controller from the chassis.  It is too close to the cutout for the speed sensor on the right side and the front left brass standoff on the motor controller will interfere with the speed sensor.  Once the standoff is removed from the motor controller you can reinstall the motor controller using the two remaining standoffs and the third that is acting as a support.
@@ -68,6 +72,14 @@ The speed sensors can be secured in place with hot glue.  If you chose to screw 
 | G | GND | GND |
 | 2 | OUT | |
 | 3 | | OUT |
+
+<img src="https://github.com/Tiogaplanet/Arduino_Smart_Car/raw/master/images/speed_sensors_installed.jpg" alt="The right side speed sensor installed in the chassis." width="800">
+
+When all changes are made to the electrical connections your wiring and Sensor Shield should look like what you see in the two figures below.
+
+<img src="https://github.com/Tiogaplanet/Arduino_Smart_Car/raw/master/images/all_wiring.jpg" alt="All connections made on the Sensor Shield." width="800">
+
+<img src="https://github.com/Tiogaplanet/Arduino_Smart_Car/raw/master/images/wiring_from_behind.jpg" alt="A backside view of the connections made on the Sensor Shield." width="800">
 
 ### Errata
 
@@ -103,8 +115,9 @@ Now that all of the hardware is in place, it's time to look at the API.
 | | turnLeftDegrees()<sup>1</sup> |
 | | turnRightDegrees()<sup>1</sup> |
 | | stop() |
+
 <sup>1</sup> Denotes a method that requires speed sensors.
 
 ## Examples
-* smart_car_test: Let the robot car roam about the room.
-* smart_car_interrupts: Another roaming example, this time using the speed sensors to drive by distance.
+* [Roam](https://github.com/Tiogaplanet/Arduino_Smart_Car/blob/master/examples/Roam/Roam.ino): Let the robot car roam about the room.
+* [RoamDistance](https://github.com/Tiogaplanet/Arduino_Smart_Car/blob/master/examples/RoamDistance/RoamDistance.ino): Another roaming example, this time using the speed sensors to drive by distance.
